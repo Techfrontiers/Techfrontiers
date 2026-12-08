@@ -21,7 +21,6 @@ I build practical tools for commerce and everyday money — with AI-assisted dev
 An AI-assisted online store for gadgets, car accessories, digital codes and lifestyle products.
 
 - Website: https://sydear.com
-- Repository: [sydear.com](https://github.com/Techfrontiers/sydear.com)
 - Status: pre-launch — an independent venture, not a registered company.
 
 ### BillSettle — Small-shop bills, paid and receipted on NEAR
